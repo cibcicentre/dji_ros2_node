@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>dji_ros2</name>
+  <version>0.0.0</version>
+  <description>ROS2 Package for DJI Mobile SDKV5</description>
+  <maintainer email="trungle1798@gmail.com">trunglp</maintainer>
+  <license>Apache-2.0</license>
+
+  <!-- Specify the build system dependencies -->
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- Specify the build dependencies -->
+  <buildtool_depend>rosidl_default_generators</buildtool_depend>
+
+  <member_of_group>rosidl_interface_packages</member_of_group>
+
+  <build_depend>ament_python</build_depend>
+  <build_depend>dji_ros2_utility</build_depend>
+
+  <!-- Specify the package dependencies -->
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>websockets</exec_depend>
+  <exec_depend>PyYAML</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>cv_bridge</exec_depend>
+  <exec_depend>opencv-python</exec_depend>
+  <exec_depend>python3-av</exec_depend>
+  <exec_depend>rclcpp</exec_depend>
+  <exec_depend>rosidl_default_runtime</exec_depend>
+  <exec_depend>dji_ros2_utility</exec_depend>
+
+  <!-- Specify the test dependencies -->
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+  <test_depend>pytest</test_depend>
+
+  <!-- Export the build type -->
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

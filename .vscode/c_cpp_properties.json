@@ -1,0 +1,29 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/trunglp/dji_ws/install/dji_ros2_utility/include/**",
+        "/home/trunglp/dji_ws/install/adaptive_local_planner_ros/include/**",
+        "/home/trunglp/dji_ws/install/adaptive_controller/include/**",
+        "/home/trunglp/ros2_ws/install/zed_components/include/**",
+        "/home/trunglp/ros2_ws/install/zed_interfaces/include/**",
+        "/home/trunglp/ros2_ws/install/sjtu_drone_description/include/**",
+        "/opt/ros/humble/include/**",
+        "/home/trunglp/dji_ws/src/AdaptiveController/include/**",
+        "/home/trunglp/dji_ws/src/adaptive_local_planner_ros/include/**",
+        "/home/trunglp/dji_ws/src/dji_ros2_utility/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

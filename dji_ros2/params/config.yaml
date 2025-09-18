@@ -1,0 +1,8 @@
+ros__parameters:
+  server_ip: '10.0.0.20'
+  aircraft_ip: '10.0.0.3'
+  port: 8000
+  service_port: 8001
+  twist_port: 8002
+  rtmp_port: 8080
+  namespace: 'dji_ros2_node'

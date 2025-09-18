@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  adaptive_controller:
+    build:
+      context: ../../..
+      dockerfile: src/MSDKROS2/Docker/Dockerfile
+    container_name: adaptive_controller_container
+    environment:
+      - ROS_DOMAIN_ID=0
+    volumes:
+      - ../../../src:/home/ros2_ws/src
+    command: /bin/bash -c "source /opt/ros/humble/setup.bash && colcon build --symlink-install && source /home/ros2_ws/install/setup.bash && ros2 launch dji_ros2 dji_launch.py"
+    networks:
+      - ros_network
+
+networks:
+  ros_network:
+    driver: bridge
